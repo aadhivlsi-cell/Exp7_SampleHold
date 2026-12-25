@@ -1,0 +1,11 @@
+* Exp7_SampleHold (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+c1 hold 0 10n
+xq1 net__q1_d clk hold 0 sh_nmos
+r1 hold net__u2_in 1k
+xu1 unconnected__u1_null1_pad1 net__q1_d vin 0 unconnected__u1_null2_pad5 net__q1_d vcc unconnected__u1_nc_pad8 lm_741
+xu2 unconnected__u2_null1_pad1 vout net__u2_in 0 unconnected__u2_null2_pad5 vout vcc unconnected__u2_nc_pad8 lm_741
+v1 vin 0 sine
+v2 clk 0 pulse
+v3 vcc 0 12V
+.end

@@ -1,0 +1,7 @@
+* Four-terminal sampling switch. Pin order D G S B.
+* Educational integrated NMOS model, substrate connected to 0 V.
+.subckt sh_nmos D G S B
+M1 D G S B NCHAN W=1500u L=2u
+.model NCHAN NMOS (level=1 VTO=1 KP=50u GAMMA=0.35 PHI=0.7 LAMBDA=0.01
++ CGSO=2e-10 CGDO=2e-10 CBD=1p CBS=1p)
+.ends sh_nmos
