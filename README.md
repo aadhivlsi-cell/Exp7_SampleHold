@@ -1,6 +1,6 @@
 # Sample and hold circuit in eSim
 
-**23EVC31 · Mixed Signal IC Laboratory · Experiment 7**
+**23EVC31 · Mixed Signal IC Laboratory · Experiment 7** · [All 7 eSim projects and results](https://github.com/aadhivlsi-cell/Exp3_ADC/blob/main/eSim-Mixed-Signal-IC-Lab.md)
 
 An NMOS switch charges a 10 nF capacitor between two LM741 buffers. A 10 kHz clock samples a 1 kHz sine wave.
 
